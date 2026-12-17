@@ -118,7 +118,21 @@ transition:opacity .3s ease;
 
 .nav-links{
 display:flex;
-gap:34px;
+flex-wrap:wrap;
+justify-content:flex-end;
+gap:8px 24px;
+}
+.nav-links a[aria-current="page"]{color:var(--accent);}
+@media(max-width:900px){
+.site-header{position:relative;flex-wrap:wrap;gap:12px 24px;padding:18px 6%;}
+.nav-links{justify-content:center;gap:4px 16px;}
+.hero{padding-top:54px;}
+}
+@media(max-width:560px){
+.site-header{justify-content:center;}
+.logo{text-align:center;}
+.nav-links{width:100%;justify-content:center;}
+.nav-links a{font-size:.68rem;}
 }
 
 .nav-links a:hover{
@@ -497,9 +511,12 @@ color:var(--text-muted);
 The Room Without Windows
 </div>
 
-<nav class="nav-links">
+<nav class="nav-links" aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="about.html">About the Book</a>
+<a href="author.html">Author</a>
+<a href="contact.html">Contact</a>
 <a href="chapters.html">Chapters</a>
-<a href="about.html">About</a>
 </nav>
 
 </header>
