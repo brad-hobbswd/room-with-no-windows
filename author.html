@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet Bradley Hobbs, Christian author of The Room Without Windows and other books and studies.">
+  <meta name="author" content="Bradley Hobbs">
+  <title>About the Author | The Room Without Windows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}
+    :root{--bg:#27231c;--panel:#433b2e;--accent:#a18c71;--text:#c8b498;--muted:#af9f88}
+    body{margin:0;background:radial-gradient(ellipse at top,#433b2e 0,#27231c 58%);color:var(--text);font:16px/1.85 Inter,Arial,sans-serif}
+    a{color:inherit;text-underline-offset:4px}
+    .site-header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:18px clamp(20px,7vw,100px);background:rgba(39,35,28,.92);border-bottom:1px solid rgba(200,180,152,.16);backdrop-filter:blur(12px)}
+    .logo{font:500 1.35rem/1.1 'Cormorant Garamond',Georgia,serif;letter-spacing:.04em}
+    .nav-links{display:flex;gap:22px;flex-wrap:wrap}.nav-links a{font-size:.74rem;letter-spacing:.1em;text-decoration:none;text-transform:uppercase;color:var(--muted)}.nav-links a:hover,.nav-links a[aria-current=page]{color:#e0d0b7}
+    main{width:min(900px,calc(100% - 40px));margin:auto;padding:clamp(54px,9vw,112px) 0}
+    .eyebrow{color:var(--accent);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+    h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.05}
+    h1{margin:12px 0 30px;font-size:clamp(3rem,7vw,5.4rem);color:#eee1cd}
+    .author-panel{padding:clamp(24px,5vw,52px);background:rgba(67,59,46,.72);border:1px solid rgba(200,180,152,.2);box-shadow:0 24px 70px rgba(0,0,0,.18)}
+    .author-panel p{max-width:68ch;color:#d2c2a8}.author-panel p:first-of-type{font-size:1.12rem;color:#e3d4bc}
+    .author-panel h2{margin:34px 0 14px;font-size:2rem;color:#e0d0b7}
+    .page-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+    .page-actions a{display:inline-flex;align-items:center;min-height:46px;padding:10px 18px;border:1px solid var(--accent);text-decoration:none;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+    .page-actions a:hover{background:var(--accent);color:#211e19}
+    @media(max-width:650px){.site-header{align-items:flex-start;flex-direction:column;gap:10px}.nav-links{gap:10px 16px}.nav-links a{font-size:.68rem}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html" style="text-decoration:none">The Room Without Windows</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About the Book</a><a href="author.html" aria-current="page">Author</a><a href="contact.html">Contact</a><a href="chapters.html">Chapters</a>
+    </nav>
+  </header>
+  <main>
+    <p class="eyebrow">The author</p>
+    <h1>Bradley Hobbs</h1>
+    <section class="author-panel">
+      <p>Bradley Hobbs is a Christian author and biblical teacher who writes about faith, Scripture, and the experiences people carry through ordinary life.</p>
+      <p>His books and studies bring biblical truth into honest questions about healing, spiritual growth, relationships, identity, and hope. Whether writing a Bible study, devotional, memoir, or fictional story, his aim is to encourage readers to return to Scripture and consider how its truth meets real life.</p>
+      <h2>About this story</h2>
+      <p><em>The Room Without Windows</em> is a contemplative parable about prayer, silence, hiddenness, and the slow reshaping of faith beneath visibility and performance. Through Elior’s journey, the book invites readers to consider what remains when outward certainty grows quiet.</p>
+      <div class="page-actions"><a href="index.html">Return to the Book</a><a href="contact.html">Contact the Author</a></div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="footer-loader.js"></script>
+</body>
+</html>
